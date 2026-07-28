@@ -1,0 +1,15 @@
+{
+  "openTasksGet.ts": "./action/file/OpenTasksGet.ts",
+  "templatesGet.ts": "./action/templates/TemplatesGet.ts",
+  "repositoryFilesListGet.ts": "./action/arc/RepositoryFilesListGet.ts",
+  "repositoryFileUpload.ts": "./action/arc/RepositoryFileUpload.ts",
+  "repositoryFileDelete.ts": "./action/arc/RepositoryFileDelete.ts",
+  "repositoryFileDownload.ts": "./action/arc/RepositoryFileDownload.ts",
+  "repositoryFileModify.ts": "./action/arc/RepositoryFileModify.ts",
+  "myVisitsGet.ts": "./action/visit/GetMyVisits.ts",
+  "VisitDelete.ts": "./action/visit/DeleteVisit.ts",
+  "agentVisitGet.ts": "./action/visit/GetAgentVisits.ts",
+  "visitSave.ts":"./action/visit/SaveVisit.ts",
+  "personVisitsGet.ts":"./action/visit/GetPersonVisits.ts",
+  "agentLocationsGet.ts": "./action/visit/GetAgentLocations.ts"
+}
